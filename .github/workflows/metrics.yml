@@ -1,17 +1,25 @@
 
+# ============================================================
+# SARVESH MARAN — GITHUB PROFILE METRICS
+# ============================================================
+
 name: GitHub Profile Metrics
 
 on:
+  # Automatic daily update (06:00 AM IST)
   schedule:
     - cron: "30 0 * * *"
 
+  # Manual execution
   workflow_dispatch:
 
+# Permission to commit generated SVG to this repository
 permissions:
   contents: write
 
 jobs:
   metrics:
+    name: Generate Premium GitHub Dashboard
     runs-on: ubuntu-latest
 
     steps:
@@ -19,51 +27,94 @@ jobs:
         uses: lowlighter/metrics@latest
 
         with:
-          token: ${{ secrets.METRICS_TOKEN }}
+          # ----------------------------------------------------
+          # GITHUB ACCOUNT
+          # ----------------------------------------------------
 
+          token: ${{ secrets.METRICS_TOKEN }}
           user: sarveshmsm15
+
+          # Generated dashboard location (repository root)
           filename: github-metrics.svg
+
+          # Dashboard template
           template: classic
 
-          # Main profile sections
+          # ----------------------------------------------------
+          # MAIN PROFILE INFORMATION
+          # ----------------------------------------------------
+
           base: header, activity, community, repositories
 
-          # Display configuration
+          # ----------------------------------------------------
+          # DISPLAY CONFIGURATION
+          # ----------------------------------------------------
+
           config_output: svg
           config_display: large
           config_timezone: Asia/Kolkata
           config_animations: yes
 
-          # GitHub achievements
+          # Continue generating the dashboard if an optional
+          # plugin encounters an error.
+          plugins_errors_fatal: no
+
+          # ----------------------------------------------------
+          # GITHUB ACHIEVEMENTS
+          # ----------------------------------------------------
+
           plugin_achievements: yes
           plugin_achievements_display: compact
 
-          # Coding habits and activity
+          # ----------------------------------------------------
+          # CODING HABITS & ACTIVITY
+          # ----------------------------------------------------
+
           plugin_habits: yes
           plugin_habits_facts: yes
           plugin_habits_charts: yes
+          plugin_habits_charts_type: graph
+          plugin_habits_trim: yes
 
-          # Isometric contribution calendar
+          # ----------------------------------------------------
+          # ISOMETRIC CONTRIBUTION CALENDAR
+          # ----------------------------------------------------
+
           plugin_isocalendar: yes
           plugin_isocalendar_duration: full-year
 
-          # Programming language analytics
+          # ----------------------------------------------------
+          # PROGRAMMING LANGUAGE ANALYTICS
+          # ----------------------------------------------------
+
           plugin_languages: yes
           plugin_languages_sections: most-used
           plugin_languages_details: percentage
           plugin_languages_limit: 8
+          plugin_languages_threshold: 1%
 
-          # Starred technology topics
+          # ----------------------------------------------------
+          # GITHUB TECHNOLOGY TOPICS
+          # ----------------------------------------------------
+
           plugin_topics: yes
           plugin_topics_mode: labels
           plugin_topics_limit: 12
 
-          # Portfolio performance analysis
+          # ----------------------------------------------------
+          # GOOGLE PAGESPEED INSIGHTS
+          # ----------------------------------------------------
+
           plugin_pagespeed: yes
+
           plugin_pagespeed_url: https://sarveshmsm15.github.io/sarvesh-portfolio/
+
           plugin_pagespeed_token: ${{ secrets.PAGESPEED_TOKEN }}
 
-          # Premium colour accents
+          # ----------------------------------------------------
+          # PREMIUM COLOUR CUSTOMIZATION
+          # ----------------------------------------------------
+
           extras_css: |
             h2 {
               color: #34d399 !important;
@@ -71,4 +122,8 @@ jobs:
 
             a {
               color: #60a5fa !important;
+            }
+
+            .label {
+              color: #a78bfa !important;
             }
