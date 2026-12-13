@@ -1,48 +1,60 @@
 
-<!-- ====================================================== -->
+<!-- ======================================================== -->
 <!-- M. SARVESH MARAN | PREMIUM GITHUB PROFILE -->
-<!-- ====================================================== -->
+<!-- AI ENGINEERING / SOFTWARE DEVELOPMENT / PRODUCT INNOVATION -->
+<!-- ======================================================== -->
 
 <div align="center">
 
-<h1>M. SARVESH MARAN</h1>
+# M. SARVESH MARAN
 
-<h3>AI & Full-Stack Software Developer · Product Builder</h3>
+### AI & Full-Stack Software Developer · Product Builder
 
-<p>
-ARTIFICIAL INTELLIGENCE &nbsp; / &nbsp;
-SOFTWARE ENGINEERING &nbsp; / &nbsp;
-PRODUCT DEVELOPMENT
-</p>
+**ARTIFICIAL INTELLIGENCE**
+&nbsp; / &nbsp;
+**SOFTWARE ENGINEERING**
+&nbsp; / &nbsp;
+**PRODUCT DEVELOPMENT**
 
-<p>
 Engineering intelligent systems, building digital products,
 and transforming ideas into practical software experiences.
-</p>
+
+<br/>
 
 <a href="https://sarveshmsm15.github.io/sarvesh-portfolio/">
-  <img src="https://img.shields.io/badge/EXPLORE_PORTFOLIO-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+  <img src="https://img.shields.io/badge/EXPLORE_PORTFOLIO-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
 </a>
-
+<a href="https://github.com/sarveshmsm15">
+  <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
 <a href="https://www.linkedin.com/in/sarvesh-maran">
-  <img src="https://img.shields.io/badge/LINKEDIN-2563EB?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  <img src="https://img.shields.io/badge/LINKEDIN-2563EB?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+<a href="mailto:sarveshmsm15@gmail.com">
+  <img src="https://img.shields.io/badge/CONTACT-10B981?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
 
-<a href="mailto:sarveshmsm15@gmail.com">
-  <img src="https://img.shields.io/badge/CONTACT-10B981?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=sarveshmsm15&style=flat-square&color=34D399&label=PROFILE+VIEWS" alt="Profile views"/>
 
 </div>
 
 ---
 
-<!-- LIVE GITHUB DASHBOARD -->
+<!-- ======================================================== -->
+<!-- LIVE GITHUB METRICS DASHBOARD -->
+<!-- ======================================================== -->
+
+<h2 align="center">◈ GITHUB ANALYTICS DASHBOARD</h2>
 
 <div align="center">
 
-<img src="github-metrics.svg"
-     width="100%"
-     alt="Sarvesh Maran GitHub Analytics Dashboard"/>
+<img
+  src="https://raw.githubusercontent.com/sarveshmsm15/sarveshmsm15/main/github-metrics.svg"
+  width="100%"
+  alt="Sarvesh Maran GitHub Analytics Dashboard"
+/>
 
 </div>
 
@@ -50,9 +62,7 @@ and transforming ideas into practical software experiences.
 
 <h2 align="center">01 / PROFESSIONAL PROFILE</h2>
 
-<p align="center">
-
-I'm <b>M. Sarvesh Maran</b>, a B.Tech Artificial Intelligence
+I'm **M. Sarvesh Maran**, a B.Tech Artificial Intelligence
 and Data Science undergraduate at Panimalar Engineering College.
 
 I work at the intersection of artificial intelligence,
@@ -61,19 +71,15 @@ software engineering, product development and user experience.
 My passion is taking ideas beyond prototypes and transforming
 them into meaningful digital products.
 
-</p>
+### Areas of Focus
 
-<div align="center">
-
-| AREA | MY FOCUS |
-|:---:|:---|
-| AI ENGINEERING | Computer vision, object detection and intelligent monitoring |
-| FULL-STACK | Responsive applications, APIs and backend architecture |
-| MOBILE | Cross-platform applications and location-based products |
-| PRODUCT | Product architecture, deployment and development |
-| UI / UX | Premium interfaces and modern digital experiences |
-
-</div>
+| DOMAIN | SPECIALIZATION |
+|:---|:---|
+| 🤖 Artificial Intelligence | Computer Vision, Object Detection, Intelligent Systems |
+| 💻 Software Engineering | Full-Stack Development, API Integration, Backend Systems |
+| 📱 Application Development | Cross-Platform Applications, Mobile Experiences |
+| ⚡ Product Engineering | Product Architecture, Development, Deployment |
+| 🎨 UI / UX | Modern Interfaces, User Experience, Digital Branding |
 
 ---
 
@@ -83,32 +89,32 @@ them into meaningful digital products.
 <tr>
 <td width="50%" valign="top">
 
-<h3 align="center">🚗 PlatzZonr</h3>
+<h3 align="center">🚗 PLATZZONR</h3>
 
 <p align="center">
 <b>FOUNDER</b>
 </p>
 
-A smart parking discovery and booking platform connecting
-vehicle owners with available parking spaces.
+A smart parking discovery and booking platform
+focused on simplifying how people find and access parking spaces.
 
-<b>Building:</b>
+**Product Focus**
 
-- Map-based parking discovery.
+- Location-based parking discovery.
 - Parking reservations and bookings.
 - Parking-space owner listings.
-- Mobile application.
+- Mobile application experiences.
 - Web administration platform.
 
 <p align="center">
-<a href="https://play.google.com/store/apps/details?id=com.parkspace.parkspace">
-Google Play ↗
+<a href="https://zonr-admin.netlify.app/app/">
+<b>EXPLORE ADMIN PORTAL →</b>
 </a>
 </p>
 
 <p align="center">
-<a href="https://zonr-admin.netlify.app/app/">
-Administration Portal ↗
+<a href="https://play.google.com/store/apps/details?id=com.parkspace.parkspace">
+Google Play →
 </a>
 </p>
 
@@ -116,16 +122,16 @@ Administration Portal ↗
 
 <td width="50%" valign="top">
 
-<h3 align="center">⚡ Wildarion Technologies</h3>
+<h3 align="center">⚡ WILDARION TECHNOLOGIES</h3>
 
 <p align="center">
 <b>CO-FOUNDER & LEAD DEVELOPER</b>
 </p>
 
-A technology venture focused on digital products,
-software development and advertising solutions.
+A technology venture focused on software solutions,
+digital products and advertising experiences.
 
-<b>My responsibilities:</b>
+**My Responsibilities**
 
 - Website and product development.
 - Frontend engineering.
@@ -135,13 +141,13 @@ software development and advertising solutions.
 
 <p align="center">
 <a href="https://wildarion.netlify.app/">
-Company Website ↗
+<b>COMPANY WEBSITE →</b>
 </a>
 </p>
 
 <p align="center">
 <a href="https://wildarionadvertisements.netlify.app/">
-Advertising Platform ↗
+Advertising Platform →
 </a>
 </p>
 
@@ -157,50 +163,54 @@ Advertising Platform ↗
 <tr>
 <td width="50%" valign="top">
 
-<h3>01. CEPTRON</h3>
+<h3>01. 🤖 CEPTRON</h3>
 
-<b>AI Exam Surveillance & Attendance System</b>
+**AI Exam Surveillance & Attendance System**
 
-An AI-assisted examination monitoring system using computer vision and real-time video processing.
+An AI-assisted examination monitoring system
+using computer vision and real-time video processing.
 
-**Core capabilities**
+**Core Capabilities**
 
 - Person and mobile-phone detection.
 - Face-based attendance workflows.
 - Examination behaviour monitoring.
 - Evidence capture and violation reporting.
 
-**Technology**
+**Technology Stack**
 
-`Python` `OpenCV` `YOLO` `PyTorch` `PyQt6` `SQLite`
+`Python` `OpenCV` `YOLO` `PyTorch`
+`PyQt6` `SQLite`
 
 <a href="https://ceptronteam.netlify.app/">
-Explore CEPTRON →
+EXPLORE CEPTRON →
 </a>
 
 </td>
 
 <td width="50%" valign="top">
 
-<h3>02. PLATZZONR / ZONR ADMIN</h3>
+<h3>02. 🅿️ ZONR ADMIN</h3>
 
-<b>Smart Parking Discovery & Management</b>
+**Smart Parking Discovery & Management**
 
-A parking ecosystem designed around location-based discovery, reservations and parking administration.
+A parking ecosystem designed around
+location-based discovery, reservations and parking administration.
 
-**Core capabilities**
+**Core Capabilities**
 
 - Parking operations dashboard.
 - Booking administration.
 - Parking-space management.
 - Reservation workflows.
 
-**Technology**
+**Technology Stack**
 
-`React` `TypeScript` `REST APIs` `Dashboard UI`
+`React` `TypeScript` `REST APIs`
+`Dashboard UI`
 
 <a href="https://zonr-admin.netlify.app/app/">
-Explore ZONR Admin →
+EXPLORE ZONR →
 </a>
 
 </td>
@@ -209,50 +219,54 @@ Explore ZONR Admin →
 <tr>
 <td width="50%" valign="top">
 
-<h3>03. FONSI</h3>
+<h3>03. ⚡ FONSI</h3>
 
-<b>Proactive Life Operating System</b>
+**Productivity & Reminder Application**
 
-A productivity product concept focused on proactive reminders, task organisation, voice-driven assistance and accessibility.
+A productivity application concept focused on helping
+users organise everyday tasks and stay on track.
 
-**Focus areas**
+**Product Focus**
 
 - Daily task organisation.
 - Intelligent reminder workflows.
 - Voice-based interactions.
 - Multilingual accessibility.
 
-**Technology**
+**Technology Stack**
 
-`React` `UI/UX` `Voice Workflows` `Responsive Web`
+`React` `UI/UX` `Voice Workflows`
+`Responsive Web`
 
 <a href="https://fonsiteam.netlify.app/">
-Explore FONSI →
+EXPLORE FONSI →
 </a>
 
 </td>
 
 <td width="50%" valign="top">
 
-<h3>04. FUELRUSH</h3>
+<h3>04. 🏍️ FUELRUSH</h3>
 
-<b>On-Demand Fuel Delivery Platform</b>
+**On-Demand Fuel Delivery Platform**
 
-A mobility and logistics product concept designed around doorstep petrol and diesel ordering.
+A mobility and logistics product concept
+focused on doorstep fuel delivery.
 
-**Focus areas**
+**Product Focus**
 
 - Fuel ordering experience.
 - Delivery tracking interface.
 - Transparent pricing workflows.
 - Digital payment experience.
 
-**Technology**
+**Technology Stack**
 
-`React` `TypeScript` `UI/UX` `Responsive Design`
+`React` `TypeScript` `UI/UX`
+`Responsive Design`
 
 <a href="https://fuelrush.netlify.app/">
-Explore FUELRUSH →
+EXPLORE FUELRUSH →
 </a>
 
 </td>
@@ -261,53 +275,45 @@ Explore FUELRUSH →
 
 ---
 
-<h2 align="center">04 / SELECTED WEB DEVELOPMENT WORK</h2>
+<h2 align="center">04 / WEB DEVELOPMENT & DIGITAL SOLUTIONS</h2>
 
-I also design and develop websites for businesses, brands,
-and digital products.
+I also work on digital platforms and websites
+for businesses, brands and product concepts.
 
-| PROJECT | DOMAIN |
+| PROJECT | INDUSTRY / DOMAIN |
 |:---|:---|
-| MaxSpeed Lift | Elevator engineering & services |
-| QYNTEX Water | Branded bottled water platform |
-| Wildarion Advertisements | Digital advertising & brand solutions |
-| RideDrag | Vehicle rental platform |
-| Mituverse | Interactive personalized web experience |
+| MAXSPEED LIFT | Elevator Engineering & Services |
+| QYNTEX WATER | Branded Bottled Water Platform |
+| WILDARION ADVERTISEMENTS | Digital Advertising & Brand Solutions |
+| RIDEDRAG | Vehicle Rental Platform |
+| MITUVERSE | Interactive Personalized Web Experience |
 
 ---
 
 <h2 align="center">05 / TECHNICAL ARSENAL</h2>
 
 <p align="center">
-<b>PROGRAMMING LANGUAGES</b>
+<b>01 — PROGRAMMING LANGUAGES</b>
+<br/><br/>
+<img src="https://skillicons.dev/icons?i=python,java,js,ts,dart,c&theme=dark" alt="Programming Languages"/>
 </p>
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=python,java,js,ts,dart,c&theme=dark"/>
+<b>02 — FRONTEND & WEB ENGINEERING</b>
+<br/><br/>
+<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,nodejs,express&theme=dark" alt="Web Development"/>
 </p>
 
 <p align="center">
-<b>FRONTEND & WEB ENGINEERING</b>
+<b>03 — AI, COMPUTER VISION & DATABASES</b>
+<br/><br/>
+<img src="https://skillicons.dev/icons?i=pytorch,opencv,mongodb,sqlite&theme=dark" alt="AI and Databases"/>
 </p>
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,nodejs,express&theme=dark"/>
-</p>
-
-<p align="center">
-<b>AI, COMPUTER VISION & DATABASES</b>
-</p>
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=pytorch,opencv,mongodb,sqlite&theme=dark"/>
-</p>
-
-<p align="center">
-<b>MOBILE DEVELOPMENT & TOOLS</b>
-</p>
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=flutter,git,github,vscode,figma&theme=dark"/>
+<b>04 — MOBILE DEVELOPMENT & TOOLS</b>
+<br/><br/>
+<img src="https://skillicons.dev/icons?i=flutter,git,github,vscode,figma&theme=dark" alt="Tools"/>
 </p>
 
 ---
@@ -316,44 +322,40 @@ and digital products.
 
 <table>
 <tr>
-<td width="33%" align="center">
 
-<h3>01</h3>
+<td width="33%" align="center" valign="top">
 
-<b>UNDERSTAND</b>
+<h2>01</h2>
 
-<p>
-Identify the problem, requirements,
-architecture and real user needs.
-</p>
+### UNDERSTAND
 
-</td>
-
-<td width="33%" align="center">
-
-<h3>02</h3>
-
-<b>ENGINEER</b>
-
-<p>
-Build functional systems with
-thoughtful interfaces and maintainable code.
-</p>
+Identify the problem, analyse requirements,
+plan architecture and understand real user needs.
 
 </td>
 
-<td width="33%" align="center">
+<td width="33%" align="center" valign="top">
 
-<h3>03</h3>
+<h2>02</h2>
 
-<b>DELIVER</b>
+### ENGINEER
 
-<p>
+Build intelligent systems and functional products
+with thoughtful interfaces and maintainable code.
+
+</td>
+
+<td width="33%" align="center" valign="top">
+
+<h2>03</h2>
+
+### DELIVER
+
 Test, refine, deploy and continuously
 improve the product experience.
-</p>
 
 </td>
+
 </tr>
 </table>
 
@@ -363,15 +365,17 @@ improve the product experience.
 
 <div align="center">
 
-<b>B.Tech — Artificial Intelligence & Data Science</b>
+### B.Tech — Artificial Intelligence & Data Science
 
-Panimalar Engineering College
+**Panimalar Engineering College**
 
 Chennai, Tamil Nadu, India
 
 `2025 – 2029`
 
-Academic interests:
+<br/>
+
+**ACADEMIC INTERESTS**
 
 Artificial Intelligence · Machine Learning · Computer Vision
 · Data Structures · Database Systems · Software Engineering
@@ -382,42 +386,43 @@ Artificial Intelligence · Machine Learning · Computer Vision
 
 <h2 align="center">08 / LET'S CONNECT</h2>
 
-<p align="center">
+<div align="center">
+
 I'm interested in meaningful engineering challenges,
 product collaborations, AI development and opportunities
 to build useful technology.
-</p>
-
-<div align="center">
-
-<a href="https://github.com/sarveshmsm15">
-<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="https://sarveshmsm15.github.io/sarvesh-portfolio/">
-<img src="https://img.shields.io/badge/PORTFOLIO-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/in/sarvesh-maran">
-<img src="https://img.shields.io/badge/LINKEDIN-2563EB?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="mailto:sarveshmsm15@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-10B981?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-</div>
 
 <br/>
 
-<div align="center">
+<a href="https://github.com/sarveshmsm15">
+<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
 
-<h3>BUILD WITH PURPOSE. ENGINEER WITH PRECISION.</h3>
+<a href="https://sarveshmsm15.github.io/sarvesh-portfolio/">
+<img src="https://img.shields.io/badge/PORTFOLIO-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
+</a>
 
-<p>
+<a href="https://www.linkedin.com/in/sarvesh-maran">
+<img src="https://img.shields.io/badge/LINKEDIN-2563EB?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+
+<a href="mailto:sarveshmsm15@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL-10B981?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
+
+<br/><br/>
+
+### BUILD WITH PURPOSE.
+### ENGINEER WITH PRECISION.
+
 <i>Learning · Building · Experimenting · Improving</i>
-</p>
 
-<b>© M. Sarvesh Maran · India 🇮🇳</b>
+<br/>
+
+**© M. Sarvesh Maran · India 🇮🇳**
 
 </div>
+
+<!-- ======================================================== -->
+<!-- END OF PROFILE -->
+<!-- ======================================================== -->
