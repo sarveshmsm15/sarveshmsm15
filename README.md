@@ -328,21 +328,7 @@ Test, refine, deploy and continuously improve the product experience.
 
 ---
 
-<h2 align="center">07 / EDUCATION</h2>
-
 <div align="center">
-
-### B.Tech — Artificial Intelligence & Data Science
-
-**Panimalar Engineering College**
-
-Chennai, Tamil Nadu, India
-
-`2025 – 2029`
-
-**ACADEMIC INTERESTS**
-
-Artificial Intelligence · Machine Learning · Computer Vision · Data Structures · Database Systems · Software Engineering
 
 </div>
 
