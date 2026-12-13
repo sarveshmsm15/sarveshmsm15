@@ -340,7 +340,7 @@ Test, refine, deploy and continuously improve the product experience.
 
 </div>
 
-<h2 align="center">08 / LET'S CONNECT</h2>
+<h2 align="center">07 / LET'S CONNECT</h2>
 
 <div align="center">
 
