@@ -1,20 +1,19 @@
 
 <!-- ======================================================== -->
 <!-- M. SARVESH MARAN | PREMIUM GITHUB PROFILE -->
-<!-- AI ENGINEERING / SOFTWARE DEVELOPMENT / PRODUCT INNOVATION -->
 <!-- ======================================================== -->
 
 <div align="center">
+
+<img src="https://user-images.githubusercontent.com/74038190/212747107-5b654ba5-31c6-4366-b42b-51b822e9bc52.gif" width="100%" alt="Animated introduction"/>
+
+<br/>
 
 # M. SARVESH MARAN
 
 ### AI & Full-Stack Software Developer · Product Builder
 
-**ARTIFICIAL INTELLIGENCE**
-&nbsp; / &nbsp;
-**SOFTWARE ENGINEERING**
-&nbsp; / &nbsp;
-**PRODUCT DEVELOPMENT**
+**ARTIFICIAL INTELLIGENCE** / **SOFTWARE ENGINEERING** / **PRODUCT DEVELOPMENT**
 
 Engineering intelligent systems, building digital products,
 and transforming ideas into practical software experiences.
@@ -22,39 +21,31 @@ and transforming ideas into practical software experiences.
 <br/>
 
 <a href="https://sarveshmsm15.github.io/sarvesh-portfolio/">
-  <img src="https://img.shields.io/badge/EXPLORE_PORTFOLIO-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
+<img src="https://img.shields.io/badge/EXPLORE_PORTFOLIO-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 </a>
 <a href="https://github.com/sarveshmsm15">
-  <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 <a href="https://www.linkedin.com/in/sarvesh-maran">
-  <img src="https://img.shields.io/badge/LINKEDIN-2563EB?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+<img src="https://img.shields.io/badge/LINKEDIN-2563EB?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 <a href="mailto:sarveshmsm15@gmail.com">
-  <img src="https://img.shields.io/badge/CONTACT-10B981?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+<img src="https://img.shields.io/badge/CONTACT-10B981?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=sarveshmsm15&style=flat-square&color=34D399&label=PROFILE+VIEWS" alt="Profile views"/>
+<img src="https://komarev.com/ghpvc/?username=sarveshmsm15&style=flat-square&color=34D399&label=PROFILE+VIEWS"/>
 
 </div>
 
 ---
 
-<!-- ======================================================== -->
-<!-- LIVE GITHUB METRICS DASHBOARD -->
-<!-- ======================================================== -->
-
 <h2 align="center">◈ GITHUB ANALYTICS DASHBOARD</h2>
 
 <div align="center">
 
-<img
-  src="https://raw.githubusercontent.com/sarveshmsm15/sarveshmsm15/main/github-metrics.svg"
-  width="100%"
-  alt="Sarvesh Maran GitHub Analytics Dashboard"
-/>
+<img src="https://raw.githubusercontent.com/sarveshmsm15/sarveshmsm15/main/github-metrics.svg" width="100%" alt="GitHub Analytics Dashboard"/>
 
 </div>
 
@@ -81,6 +72,12 @@ them into meaningful digital products.
 | ⚡ Product Engineering | Product Architecture, Development, Deployment |
 | 🎨 UI / UX | Modern Interfaces, User Experience, Digital Branding |
 
+<div align="center">
+
+<img src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" width="85%" alt="Animated technology illustration"/>
+
+</div>
+
 ---
 
 <h2 align="center">02 / VENTURES & LEADERSHIP</h2>
@@ -91,12 +88,9 @@ them into meaningful digital products.
 
 <h3 align="center">🚗 PLATZZONR</h3>
 
-<p align="center">
-<b>FOUNDER</b>
-</p>
+<p align="center"><b>FOUNDER</b></p>
 
-A smart parking discovery and booking platform
-focused on simplifying how people find and access parking spaces.
+A smart parking discovery and booking platform focused on simplifying how people find and access parking spaces.
 
 **Product Focus**
 
@@ -107,15 +101,11 @@ focused on simplifying how people find and access parking spaces.
 - Web administration platform.
 
 <p align="center">
-<a href="https://zonr-admin.netlify.app/app/">
-<b>EXPLORE ADMIN PORTAL →</b>
-</a>
+<a href="https://zonr-admin.netlify.app/app/"><b>EXPLORE ADMIN PORTAL →</b></a>
 </p>
 
 <p align="center">
-<a href="https://play.google.com/store/apps/details?id=com.parkspace.parkspace">
-Google Play →
-</a>
+<a href="https://play.google.com/store/apps/details?id=com.parkspace.parkspace">Google Play →</a>
 </p>
 
 </td>
@@ -124,12 +114,9 @@ Google Play →
 
 <h3 align="center">⚡ WILDARION TECHNOLOGIES</h3>
 
-<p align="center">
-<b>CO-FOUNDER & LEAD DEVELOPER</b>
-</p>
+<p align="center"><b>CO-FOUNDER & LEAD DEVELOPER</b></p>
 
-A technology venture focused on software solutions,
-digital products and advertising experiences.
+A technology venture focused on software solutions, digital products and advertising experiences.
 
 **My Responsibilities**
 
@@ -140,15 +127,11 @@ digital products and advertising experiences.
 - Product implementation and deployment.
 
 <p align="center">
-<a href="https://wildarion.netlify.app/">
-<b>COMPANY WEBSITE →</b>
-</a>
+<a href="https://wildarion.netlify.app/"><b>COMPANY WEBSITE →</b></a>
 </p>
 
 <p align="center">
-<a href="https://wildarionadvertisements.netlify.app/">
-Advertising Platform →
-</a>
+<a href="https://wildarionadvertisements.netlify.app/">Advertising Platform →</a>
 </p>
 
 </td>
@@ -167,8 +150,7 @@ Advertising Platform →
 
 **AI Exam Surveillance & Attendance System**
 
-An AI-assisted examination monitoring system
-using computer vision and real-time video processing.
+An AI-assisted examination monitoring system using computer vision and real-time video processing.
 
 **Core Capabilities**
 
@@ -179,12 +161,9 @@ using computer vision and real-time video processing.
 
 **Technology Stack**
 
-`Python` `OpenCV` `YOLO` `PyTorch`
-`PyQt6` `SQLite`
+`Python` `OpenCV` `YOLO` `PyTorch` `PyQt6` `SQLite`
 
-<a href="https://ceptronteam.netlify.app/">
-EXPLORE CEPTRON →
-</a>
+<a href="https://ceptronteam.netlify.app/">EXPLORE CEPTRON →</a>
 
 </td>
 
@@ -194,8 +173,7 @@ EXPLORE CEPTRON →
 
 **Smart Parking Discovery & Management**
 
-A parking ecosystem designed around
-location-based discovery, reservations and parking administration.
+A parking ecosystem designed around location-based discovery, reservations and parking administration.
 
 **Core Capabilities**
 
@@ -206,12 +184,9 @@ location-based discovery, reservations and parking administration.
 
 **Technology Stack**
 
-`React` `TypeScript` `REST APIs`
-`Dashboard UI`
+`React` `TypeScript` `REST APIs` `Dashboard UI`
 
-<a href="https://zonr-admin.netlify.app/app/">
-EXPLORE ZONR →
-</a>
+<a href="https://zonr-admin.netlify.app/app/">EXPLORE ZONR →</a>
 
 </td>
 </tr>
@@ -223,8 +198,7 @@ EXPLORE ZONR →
 
 **Productivity & Reminder Application**
 
-A productivity application concept focused on helping
-users organise everyday tasks and stay on track.
+A productivity application concept focused on helping users organise everyday tasks and stay on track.
 
 **Product Focus**
 
@@ -235,12 +209,9 @@ users organise everyday tasks and stay on track.
 
 **Technology Stack**
 
-`React` `UI/UX` `Voice Workflows`
-`Responsive Web`
+`React` `UI/UX` `Voice Workflows` `Responsive Web`
 
-<a href="https://fonsiteam.netlify.app/">
-EXPLORE FONSI →
-</a>
+<a href="https://fonsiteam.netlify.app/">EXPLORE FONSI →</a>
 
 </td>
 
@@ -250,8 +221,7 @@ EXPLORE FONSI →
 
 **On-Demand Fuel Delivery Platform**
 
-A mobility and logistics product concept
-focused on doorstep fuel delivery.
+A mobility and logistics product concept focused on doorstep fuel delivery.
 
 **Product Focus**
 
@@ -262,12 +232,9 @@ focused on doorstep fuel delivery.
 
 **Technology Stack**
 
-`React` `TypeScript` `UI/UX`
-`Responsive Design`
+`React` `TypeScript` `UI/UX` `Responsive Design`
 
-<a href="https://fuelrush.netlify.app/">
-EXPLORE FUELRUSH →
-</a>
+<a href="https://fuelrush.netlify.app/">EXPLORE FUELRUSH →</a>
 
 </td>
 </tr>
@@ -277,8 +244,7 @@ EXPLORE FUELRUSH →
 
 <h2 align="center">04 / WEB DEVELOPMENT & DIGITAL SOLUTIONS</h2>
 
-I also work on digital platforms and websites
-for businesses, brands and product concepts.
+I also work on digital platforms and websites for businesses, brands and product concepts.
 
 | PROJECT | INDUSTRY / DOMAIN |
 |:---|:---|
@@ -295,26 +261,32 @@ for businesses, brands and product concepts.
 <p align="center">
 <b>01 — PROGRAMMING LANGUAGES</b>
 <br/><br/>
-<img src="https://skillicons.dev/icons?i=python,java,js,ts,dart,c&theme=dark" alt="Programming Languages"/>
+<img src="https://skillicons.dev/icons?i=python,java,js,ts,dart,c&theme=dark"/>
 </p>
 
 <p align="center">
 <b>02 — FRONTEND & WEB ENGINEERING</b>
 <br/><br/>
-<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,nodejs,express&theme=dark" alt="Web Development"/>
+<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,nodejs,express&theme=dark"/>
 </p>
 
 <p align="center">
 <b>03 — AI, COMPUTER VISION & DATABASES</b>
 <br/><br/>
-<img src="https://skillicons.dev/icons?i=pytorch,opencv,mongodb,sqlite&theme=dark" alt="AI and Databases"/>
+<img src="https://skillicons.dev/icons?i=pytorch,opencv,mongodb,sqlite&theme=dark"/>
 </p>
 
 <p align="center">
 <b>04 — MOBILE DEVELOPMENT & TOOLS</b>
 <br/><br/>
-<img src="https://skillicons.dev/icons?i=flutter,git,github,vscode,figma&theme=dark" alt="Tools"/>
+<img src="https://skillicons.dev/icons?i=flutter,git,github,vscode,figma&theme=dark"/>
 </p>
+
+<div align="center">
+
+<img src="https://user-images.githubusercontent.com/74038190/212749447-bfb7e725-6987-49d9-ae85-2015e3e7cc41.gif" width="85%" alt="Animated coding illustration"/>
+
+</div>
 
 ---
 
@@ -322,15 +294,13 @@ for businesses, brands and product concepts.
 
 <table>
 <tr>
-
 <td width="33%" align="center" valign="top">
 
 <h2>01</h2>
 
 ### UNDERSTAND
 
-Identify the problem, analyse requirements,
-plan architecture and understand real user needs.
+Identify the problem, analyse requirements, plan architecture and understand real user needs.
 
 </td>
 
@@ -340,8 +310,7 @@ plan architecture and understand real user needs.
 
 ### ENGINEER
 
-Build intelligent systems and functional products
-with thoughtful interfaces and maintainable code.
+Build intelligent systems and functional products with thoughtful interfaces and maintainable code.
 
 </td>
 
@@ -351,11 +320,9 @@ with thoughtful interfaces and maintainable code.
 
 ### DELIVER
 
-Test, refine, deploy and continuously
-improve the product experience.
+Test, refine, deploy and continuously improve the product experience.
 
 </td>
-
 </tr>
 </table>
 
@@ -373,41 +340,42 @@ Chennai, Tamil Nadu, India
 
 `2025 – 2029`
 
-<br/>
-
 **ACADEMIC INTERESTS**
 
-Artificial Intelligence · Machine Learning · Computer Vision
-· Data Structures · Database Systems · Software Engineering
+Artificial Intelligence · Machine Learning · Computer Vision · Data Structures · Database Systems · Software Engineering
 
 </div>
 
 ---
 
+<div align="center">
+
+<img src="https://user-images.githubusercontent.com/74038190/212747107-5b654ba5-31c6-4366-b42b-51b822e9bc52.gif" width="80%" alt="Animated closing banner"/>
+
+</div>
+
 <h2 align="center">08 / LET'S CONNECT</h2>
 
 <div align="center">
 
-I'm interested in meaningful engineering challenges,
-product collaborations, AI development and opportunities
-to build useful technology.
+I'm interested in meaningful engineering challenges, product collaborations, AI development and opportunities to build useful technology.
 
-<br/>
+<br/><br/>
 
 <a href="https://github.com/sarveshmsm15">
-<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <a href="https://sarveshmsm15.github.io/sarvesh-portfolio/">
-<img src="https://img.shields.io/badge/PORTFOLIO-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
+<img src="https://img.shields.io/badge/PORTFOLIO-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 </a>
 
 <a href="https://www.linkedin.com/in/sarvesh-maran">
-<img src="https://img.shields.io/badge/LINKEDIN-2563EB?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+<img src="https://img.shields.io/badge/LINKEDIN-2563EB?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
 <a href="mailto:sarveshmsm15@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-10B981?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+<img src="https://img.shields.io/badge/EMAIL-10B981?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 <br/><br/>
@@ -415,9 +383,7 @@ to build useful technology.
 ### BUILD WITH PURPOSE.
 ### ENGINEER WITH PRECISION.
 
-<i>Learning · Building · Experimenting · Improving</i>
-
-<br/>
+*Learning · Building · Experimenting · Improving*
 
 **© M. Sarvesh Maran · India 🇮🇳**
 
